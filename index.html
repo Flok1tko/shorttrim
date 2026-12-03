@@ -8,10 +8,13 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo" href="index.html">
+            <img src="img/logo.svg" alt="" width="44" height="44">
+            Shorttrim
+        </a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html" aria-current="page">Start</a></li>
@@ -23,9 +26,67 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Online-Terminbuchung für Ihren Friseursalon</h1>
-        <p>Inhalt Startseite</p>
+    <main id="main" tabindex="-1">
+        
+        <section class="hero">
+      <h1>Online-Terminbuchung für Ihren Friseursalon</h1>
+      <p class="lead">Mit Shorttrim buchen Ihre Kund:innen rund um die Uhr online – Sie sparen Zeit am Telefon und vermeiden leere Stühle.</p>
+      <p>
+        <a class="btn" href="shop.html">Tarife ansehen</a>
+        <a class="btn btn-zweit" href="demo.html">Demo ausprobieren</a>
+      </p>
+    </section>
+
+    <figure class="foto">
+      <img src="img/salon.jpg" width="1280" height="853"
+           alt="Leerer Friseursalon in Schwarz-Weiß mit zwei klassischen Friseurstühlen vor einer Spiegelwand">
+      <figcaption>Foto: Wilfredo Rodríguez, Wikimedia Commons, CC0</figcaption>
+    </figure>
+
+    <section>
+      <h2>Funktionen</h2>
+      <div class="karten">
+        <article class="karte">
+          <h3>Online-Buchung 24/7</h3>
+          <p>Ihre Kund:innen buchen über Ihre Website oder einen Link – auch nachts und am Wochenende.</p>
+        </article>
+        <article class="karte">
+          <h3>Terminkalender</h3>
+          <p>Alle Termine, Mitarbeiter:innen und Stühle auf einen Blick. Keine Doppelbuchungen mehr.</p>
+        </article>
+        <article class="karte">
+          <h3>Automatische Erinnerungen</h3>
+          <p>Erinnerungen per E-Mail und SMS sorgen dafür, dass weniger Termine platzen.</p>
+        </article>
+        <article class="karte">
+          <h3>Kundenkartei</h3>
+          <p>Letzte Behandlung, Haarfarbe und Notizen – alles griffbereit beim nächsten Besuch.</p>
+        </article>
+        <article class="karte">
+          <h3>Leistungskatalog</h3>
+          <p>Legen Sie Leistungen mit Dauer und Preis an, z. B. Herrenschnitt, Färben oder Bartpflege.</p>
+        </article>
+        <article class="karte">
+          <h3>Auswertungen</h3>
+          <p>Auslastung, Umsatz und beliebteste Leistungen – für bessere Entscheidungen.</p>
+        </article>
+      </div>
+    </section>
+
+     <section>
+      <h2>Für wen ist Shorttrim?</h2>
+      <p>Shorttrim ist für kleine Friseursalons und Barbershops mit 1 bis 10 Mitarbeiter:innen in Österreich und Deutschland gemacht.
+         Ohne IT-Kenntnisse in 15 Minuten eingerichtet – läuft im Browser auf PC, Tablet und Smartphone.</p>
+    </section>
+
+    <section>
+      <h2>Unser Modell: fair und flexibel</h2>
+      <p>Starten Sie kostenlos mit dem Starter-Tarif. Wenn Ihr Salon wächst, wechseln Sie in den Tarif Salon oder Pro – monatlich kündbar oder günstiger im Jahresabo.</p>
+      <p><a class="btn" href="shop.html">Zu den Tarifen</a></p>
+    </section>
+
+
+        
     </main>
 
     <footer> 
@@ -34,9 +95,9 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+<script src="js/consent.js"></script></body>
 </html>

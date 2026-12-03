@@ -8,10 +8,10 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html" >Start</a></li>
@@ -23,10 +23,70 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Preise und Tarife</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+     <main id="main" tabindex="-1">
+    <h1>Preise und Tarife</h1>
+    <p class="lead">Starten Sie kostenlos. Alle Preise verstehen sich netto zzgl. 20 % USt. – unsere Kund:innen sind Unternehmen.</p>
+
+    <h2>Tarife</h2>
+    <div class="karten">
+      <article class="karte">
+        <h3>Starter</h3>
+        <p class="preis">0 € <span>/ Monat</span></p>
+        <ul>
+          <li>1 Mitarbeiter:in</li>
+          <li>50 Buchungen pro Monat</li>
+          <li>E-Mail-Erinnerungen</li>
+        </ul>
+        <button class="btn" data-name="Starter" data-preis="0">In den Warenkorb</button>
+      </article>
+
+      <article class="karte">
+        <h3>Salon</h3>
+        <p class="preis">29 € <span>/ Monat</span></p>
+        <ul>
+          <li>bis 5 Mitarbeiter:innen</li>
+          <li>unbegrenzte Buchungen</li>
+          <li>Kundenkartei</li>
+        </ul>
+        <button class="btn" data-name="Salon (Monatsabo)" data-preis="29">In den Warenkorb</button>
+      </article>
+
+      <article class="karte">
+        <h3>Pro</h3>
+        <p class="preis">59 € <span>/ Monat</span></p>
+        <ul>
+          <li>unbegrenzt Mitarbeiter:innen</li>
+          <li>Auswertungen</li>
+          <li>mehrere Filialen</li>
+        </ul>
+        <button class="btn" data-name="Pro (Monatsabo)" data-preis="59">In den Warenkorb</button>
+      </article>
+    </div>
+    <p>Im Jahresabo erhalten Sie 2 Monate gratis: Salon 290 €/Jahr, Pro 590 €/Jahr.</p>
+
+    <h2>Zusatzleistungen</h2>
+    <div class="karten">
+      <article class="karte">
+        <h3>SMS-Paket</h3>
+        <p class="preis">9 € <span>einmalig</span></p>
+        <p>200 SMS-Erinnerungen für Ihre Kund:innen.</p>
+        <button class="btn" data-name="SMS-Paket" data-preis="9">In den Warenkorb</button>
+      </article>
+      <article class="karte">
+        <h3>Einrichtungsservice</h3>
+        <p class="preis">99 € <span>einmalig</span></p>
+        <p>Wir richten Leistungen und Kalender für Ihren Salon ein.</p>
+        <button class="btn" data-name="Einrichtungsservice" data-preis="99">In den Warenkorb</button>
+      </article>
+    </div>
+
+    <h2 id="warenkorb-titel" tabindex="-1">Warenkorb</h2>
+    <div id="warenkorb">
+      <p>Ihr Warenkorb ist leer.</p>
+    </div>
+
+    <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +94,11 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+
+     <script src="js/warenkorb.js"></script>
+<script src="js/consent.js"></script></body>
 </html>

@@ -1,3 +1,32 @@
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/AtkinsonHyperlegible-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/AtkinsonHyperlegible-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/AtkinsonHyperlegible-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/AtkinsonHyperlegible-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
     --petrol:  #0F4C5C;
     --akzent: #B45309;
@@ -7,7 +36,7 @@
 
 body {
     margin:  0; 
-    font-family: system-ui, sans-serif; 
+    font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
     font-size: 1.1rem; 
     line-height: 1.6; 
     color: var(--text); 
@@ -98,4 +127,177 @@ footer :focus-visible {
 }
 .skip-link:focus {
     top: 1rem; 
+}
+
+.hero {
+  padding: 2rem 0;
+}
+.lead {
+  font-size: 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--petrol);
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0.3rem 0.5rem 0.3rem 0;
+  border: 2px solid var(--petrol);
+}
+.btn:hover {
+  background: #0B3A46;
+}
+.btn-zweit {
+  background: white;
+  color: var(--petrol);
+}
+.btn-zweit:hover {
+  background: #E6F0F2;
+}
+
+.karten {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.karte {
+  background: white;
+  border: 1px solid #C9D3D6;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+.karte h3 {
+  margin-top: 0;
+  color: var(--petrol);
+}
+
+.preis {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--petrol);
+  margin: 0.3rem 0;
+}
+.preis span {
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--text);
+}
+button.btn {
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.btn-klein {
+  font: inherit;
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  min-height: 32px;
+  border: 2px solid var(--petrol);
+  border-radius: 6px;
+  background: white;
+  color: var(--petrol);
+  cursor: pointer;
+}
+
+.feld { margin-bottom: 1rem; max-width: 30rem; }
+.feld label { display: block; font-weight: bold; margin-bottom: 0.3rem; }
+input[type="text"], input[type="email"], textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  border: 2px solid #5B6B70;
+  border-radius: 6px;
+}
+input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: #B91C1C; }
+fieldset { border: 1px solid #C9D3D6; border-radius: 8px; margin-bottom: 1rem; max-width: 30rem; }
+fieldset label { display: block; padding: 0.3rem 0; }
+input[type="radio"], input[type="checkbox"] { width: 1.2rem; height: 1.2rem; }
+.fehlerbox { border: 3px solid #B91C1C; background: #FEF2F2; padding: 0.5rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.hinweis { background: #E6F0F2; padding: 0.7rem 1rem; border-left: 4px solid var(--petrol); }
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.foto { margin: 1rem 0 2rem; }
+.foto img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+.foto figcaption {
+  font-size: 0.9rem;
+  margin-top: 0.4rem;
+}
+
+.blatt-oben, .blatt-unten {
+  transform-origin: 32px 32px;
+}
+.animiert .blatt-oben  { animation: schnipp-oben 0.5s ease-in-out 2; }
+.animiert .blatt-unten { animation: schnipp-unten 0.5s ease-in-out 2; }
+
+@keyframes schnipp-oben {
+  50% { transform: rotate(-22deg); }   
+}
+@keyframes schnipp-unten {
+  50% { transform: rotate(22deg); }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .animiert .blatt-oben, .animiert .blatt-unten { animation: none; }
+}
+
+@keyframes einblenden {
+  to { opacity: 1; }
+}
+@keyframes zeichnen {
+  to { stroke-dashoffset: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animiert .griff, .animiert .klinge {
+    animation: none;
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+.tabelle { overflow-x: auto; }  
+table { border-collapse: collapse; width: 100%; background: white; }
+caption { text-align: left; font-weight: bold; padding: 0.5rem 0; }
+th, td { border: 1px solid #C9D3D6; padding: 0.5rem 0.8rem; text-align: left; vertical-align: top; }
+thead th { background: #E6F0F2; }
+
+.cookie-banner {
+  background: white;
+  border-bottom: 4px solid var(--petrol);
+  padding: 1rem;
+}
+.cookie-banner h2 { margin-top: 0; }
+
+.link-button {
+  background: none;
+  border: none;
+  color: white;
+  text-decoration: underline;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
 }

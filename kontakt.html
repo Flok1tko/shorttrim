@@ -8,10 +8,10 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html">Start</a></li>
@@ -23,10 +23,48 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Kontakt</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+    <main id="main" tabindex="-1">
+    <h1>Kontakt</h1>
+    <p>[Einleitungssatz]</p>
+
+    <h2>So erreichen Sie uns</h2>
+    <p>
+      [Firmenname]<br>
+      [Adresse]<br>
+      E-Mail: <a href="mailto:[E-Mail]">[E-Mail]</a><br>
+      Telefon: <a href="tel:[Nummer ohne Leerzeichen]">[Nummer]</a><br>
+      [Erreichbarkeit, z. B. Mo–Fr 9–17 Uhr]
+    </p>
+
+    <h2>Kontaktformular</h2>
+    <p class="hinweis"><strong>Simulation:</strong> Das Formular versendet keine Daten.</p>
+
+    <form id="kontakt-form" novalidate>
+      <div id="fehler" class="fehlerbox" role="alert" tabindex="-1" hidden></div>
+      <p>Pflichtfelder sind mit * gekennzeichnet.</p>
+
+      <div class="feld">
+        <label for="name">Name *</label>
+        <input type="text" id="name" autocomplete="name" required>
+      </div>
+      <div class="feld">
+        <label for="email">E-Mail-Adresse *</label>
+        <input type="email" id="email" autocomplete="email" required>
+      </div>
+      <div class="feld">
+        <label for="nachricht">Nachricht *</label>
+        <textarea id="nachricht" rows="6" required></textarea>
+      </div>
+      <p>[Datenschutz-Hinweis: wofür die Daten verwendet werden, mit Link zur Datenschutzerklärung]</p>
+
+      <button type="submit" class="btn">Nachricht senden</button>
+    </form>
+
+    <div id="danke" hidden>
+      <h2 tabindex="-1">Danke für Ihre Nachricht!</h2>
+      <p>[ ]</p>
+    </div>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +72,10 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+    <script src="js/kontakt.js"></script>
+<script src="js/consent.js"></script></body>
 </html>

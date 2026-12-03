@@ -8,10 +8,10 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html">Start</a></li>
@@ -23,10 +23,42 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Medien und Lizenzen</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+    <main id="main" tabindex="-1">
+    <h1>Medien und Lizenzen</h1>
+    <p>[Einleitung]</p>
+
+    <div class="tabelle">
+      <table>
+        <caption>Verwendete Medien</caption>
+        <thead>
+          <tr>
+            <th scope="col">Medium</th><th scope="col">Art</th><th scope="col">Urheber</th>
+            <th scope="col">Lizenz</th><th scope="col">Quelle</th><th scope="col">Verwendung</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Logo</td><td>Grafik (SVG)</td><td>[ ]</td><td>[ ]</td><td>eigene Erstellung</td><td>Header, Über uns</td></tr>
+          <tr><td>Bewegungsmarke</td><td>Animation (CSS)</td><td>[ ]</td><td>[ ]</td><td>eigene Erstellung</td><td>Über uns</td></tr>
+          <tr><td>Klangmarke</td><td>Sound</td><td>[ ]</td><td>[ ]</td><td>eigene Aufnahme</td><td>Über uns</td></tr>
+          <tr><td>Foto „Barber shop, Quebec city, Canada“</td><td>Foto</td><td>Wilfredo Rodríguez</td><td>CC0 1.0</td>
+              <td><a href="https://commons.wikimedia.org/wiki/File:Barber_shop,_Quebec_city,_Canada.jpg">Wikimedia Commons</a></td><td>Startseite</td></tr>
+          <tr><td>Atkinson Hyperlegible</td><td>Schriftart</td><td>Braille Institute of America</td>
+              <td><a href="fonts/OFL.txt">SIL Open Font License 1.1</a></td><td>Google Fonts</td><td>gesamte Website</td></tr>
+          <tr><td>Texte</td><td>Text</td><td>[ ]</td><td>[ ]</td><td>eigene Erstellung</td><td>gesamte Website</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Sicherung der Verwertungsrechte</h2>
+    <h3>Eigene Werke (Logo, Animation, Sound, Texte)</h3>
+    <p>[ ]</p>
+    <h3>Foto (CC0)</h3>
+    <p>[ ]</p>
+    <h3>Schriftart (OFL)</h3>
+    <p>[ ]</p>
+    <h3>Marken Dritter im Foto</h3>
+    <p>[ ]</p>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +66,9 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+<script src="js/consent.js"></script></body>
 </html>

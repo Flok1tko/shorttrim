@@ -3,30 +3,121 @@
 <head> 
     <meta charset="utf-8"> 
     <meta name ="viewport" content="width=device-width, initial-scale=1"> 
-    <title>Shorttrim - Online-Terminbuchung für Friseure</title>
+    <title>Über uns - Shorttrim</title>
     <link rel="stylesheet" href="css/style.css"> 
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
-                <li><a href="index.html" aria-current="page">Start</a></li>
+                <li><a href="index.html">Start</a></li>
                 <li><a href="demo.html">Demo</a></li>
                 <li><a href="shop.html">Shop</a></li>
-                <li><a href="about.html">Über uns</a></li>
+                <li><a href="about.html"aria-current="page">Über uns</a></li>
                 <li><a href="kontakt.html">Kontakt</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Online-Terminbuchung für Ihren Friseursalon</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+    <main id="main" tabindex="-1">
+    <h1>Über uns</h1>
+
+    <h2>Das Unternehmen</h2>
+    <p>[Text über Shorttrim GmbH: Standort, Gründung, Mitarbeiter, Idee]</p>
+
+    <h2>Unsere Marken</h2>
+
+    <h3>1. Wortbildmarke</h3>
+    <img src="img/logo.svg" width="120" height="120" alt="Shorttrim-Logo: eine Schere, deren Klingen ein Häkchen bilden">
+    <p>[Bedeutung des Logos]</p>
+
+    <h3>2. Klangmarke</h3>
+    <audio controls preload="none">
+      <source src="audio/klangmarke.m4a" type="audio/mp4">
+      Ihr Browser kann die Audiodatei nicht abspielen.
+      <a href="audio/klangmarke.m4a">Klangmarke herunterladen</a>
+    </audio>
+    <p class="beschreibung"><strong>Beschreibung des Klangs:</strong> [z. B. was man hört und wie lange]</p>
+    <p>[Bedeutung der Klangmarke]</p>
+
+    <h3>3. Bewegungsmarke</h3>
+     <div class="bewegungsmarke">
+        <svg id="logo-animiert" class="animiert" viewBox="0 0 64 64" width="160" height="160"
+           role="img" aria-labelledby="bm-titel">
+        <title id="bm-titel">Animiertes Shorttrim-Logo: Die Schere schließt und öffnet sich zweimal</title>
+        <circle cx="32" cy="32" r="30" fill="#0F4C5C"/>
+        <g class="blatt-oben">
+          <circle cx="17" cy="23" r="6" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+          <path d="M22 26 L52 41" stroke="#FCD34D" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g class="blatt-unten">
+          <circle cx="17" cy="41" r="6" fill="none" stroke="#FFFFFF" stroke-width="3.5"/>
+          <path d="M22 38 L52 23" stroke="#FCD34D" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <circle cx="32" cy="32" r="2.5" fill="#FFFFFF"/>
+      </svg>
+      <p><button type="button" class="btn" id="animation-start">Animation abspielen</button></p>
+    </div>
+    <p class="beschreibung"><strong>Ablauf:</strong> [Beschreibung, was passiert, in deinen Worten]</p>
+    <p>[Bedeutung der Bewegungsmarke]</p>
+
+        <h2>Nizza-Klassen</h2>
+    <p>[Kurzer Einleitungssatz: wo und wie die Marken angemeldet werden sollen]</p>
+    <div class="tabelle">
+      <table>
+        <caption>Zuordnung der Marken zu den Nizza-Klassen</caption>
+        <thead>
+          <tr>
+            <th scope="col">Klasse</th>
+            <th scope="col">Waren / Dienstleistungen</th>
+            <th scope="col">Wortbildmarke</th>
+            <th scope="col">Klangmarke</th>
+            <th scope="col">Bewegungsmarke</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">9</th>
+            <td>[was in Klasse 9 fällt]</td>
+            <td>ja</td><td>ja</td><td>ja</td>
+          </tr>
+          <tr>
+            <th scope="row">42</th>
+            <td>[was in Klasse 42 fällt]</td>
+            <td>ja</td><td>ja</td><td>ja</td>
+          </tr>
+          <tr>
+            <th scope="row">35</th>
+            <td>[was in Klasse 35 fällt]</td>
+            <td>ja</td><td>–</td><td>–</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>[Begründung, warum diese Klassen]</p>
+
+    <h2>Markenrecherche</h2>
+    <p>[Wo du gesucht hast: TMview usw.]</p>
+
+    <figure class="foto">
+      <img src="img/recherche-trimly.png" alt="[Screenshot beschreiben: TMview-Suche nach Trimly mit mehreren eingetragenen Marken]">
+      <figcaption>[Bildunterschrift]</figcaption>
+    </figure>
+    <p>[Bewertung: warum Trimly verworfen wurde]</p>
+
+    <figure class="foto">
+      <img src="img/recherche-shorttrim.png" alt="[Screenshot beschreiben]">
+      <figcaption>[Bildunterschrift]</figcaption>
+    </figure>
+    <p>[Bewertung: warum Shorttrim frei ist]</p>
+
+    <h3>Abgrenzung</h3>
+    <p>[Wortwahl, Bildwahl, Farbwahl, Position, Form: worauf du geachtet hast]</p>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +125,18 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+      <script>
+    
+    document.getElementById("animation-start").addEventListener("click", () => {
+      const logo = document.getElementById("logo-animiert");
+      logo.classList.remove("animiert");
+      void logo.getBoundingClientRect();
+      logo.classList.add("animiert");
+    });
+  </script>
+<script src="js/consent.js"></script></body>
 </html>

@@ -8,10 +8,10 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html">Start</a></li>
@@ -23,10 +23,48 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Impressum</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+    <main id="main" tabindex="-1">
+    <h1>Impressum</h1>
+    <p class="hinweis">[Hinweis, dass alle Daten fiktiv sind]</p>
+
+    <h2>Angaben gemäß § 5 ECG, § 14 UGB und § 24 MedienG</h2>
+    <div class="tabelle">
+      <table>
+        <caption>Unternehmensdaten</caption>
+        <tbody>
+          <tr><th scope="row">Medieninhaber</th><td>[ ]</td></tr>
+          <tr><th scope="row">Anschrift</th><td>[ ]</td></tr>
+          <tr><th scope="row">Rechtsform</th><td>[ ]</td></tr>
+          <tr><th scope="row">Geschäftsführer</th><td>[ ]</td></tr>
+          <tr><th scope="row">Unternehmensgegenstand</th><td>[ ]</td></tr>
+          <tr><th scope="row">Firmenbuchnummer</th><td>[ ]</td></tr>
+          <tr><th scope="row">Firmenbuchgericht</th><td>[ ]</td></tr>
+          <tr><th scope="row">UID-Nummer</th><td>[ ]</td></tr>
+          <tr><th scope="row">E-Mail</th><td>[ ]</td></tr>
+          <tr><th scope="row">Telefon</th><td>[ ]</td></tr>
+          <tr><th scope="row">Kammer</th><td>[ ]</td></tr>
+          <tr><th scope="row">Gewerbe</th><td>[ ]</td></tr>
+          <tr><th scope="row">Gewerbebehörde</th><td>[ ]</td></tr>
+          <tr><th scope="row">Berufsrecht</th><td>[ ]</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Offenlegung gemäß § 25 MedienG</h2>
+    <h3>Beteiligungsverhältnisse</h3>
+    <p>[ ]</p>
+    <h3>Grundlegende Richtung (Blattlinie)</h3>
+    <p>[ ]</p>
+
+    <h2>Verbraucherstreitbeilegung</h2>
+    <p>[ ]</p>
+
+    <h2>Haftung für Links</h2>
+    <p>[ ]</p>
+
+    <h2>Urheberrecht</h2>
+    <p>[ ]</p>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +72,9 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+<script src="js/consent.js"></script></body>
 </html>

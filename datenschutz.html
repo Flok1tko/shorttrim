@@ -8,10 +8,10 @@
 </head>
 <body>
 
-    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a> <section id="cookie-banner" class="cookie-banner" aria-labelledby="cookie-titel" hidden><h2 id="cookie-titel" tabindex="-1">Datenschutz-Einstellungen</h2><p>[Text: was gespeichert wird, Link zur Datenschutzerklärung]</p><p><button type="button" class="btn" id="cookie-alle">Alle akzeptieren</button> <button type="button" class="btn" id="cookie-notwendig">Nur notwendige</button></p></section>
 
     <header>  
-        <a class="logo"   href="index.html">Shorttrim</a>
+        <a class="logo"   href="index.html"><img src="img/logo.svg" alt="" width="44" height="44"> Shorttrim</a>
         <nav aria-label="Hauptnavigation"> 
             <ul>
                 <li><a href="index.html">Start</a></li>
@@ -23,10 +23,52 @@
         </nav>
     </header>
 
-    <main id="main">
-        <h1>Datenschutzerklärung</h1>
-        <p>Inhalt Startseite</p>
-    </main>
+   <main id="main" tabindex="-1">
+    <h1>Datenschutzerklärung</h1>
+    <p class="hinweis">[Hinweis: Studienprojekt, Prozesse simuliert]</p>
+
+    <h2>1. Verantwortlicher</h2>
+    <p>[ ]</p>
+
+    <h2>2. Hosting und Server-Logfiles</h2>
+    <p>[ ]</p>
+
+    <h2 id="cookies">3. Cookies und lokaler Speicher</h2>
+    <p>[ ]</p>
+    <div class="tabelle">
+      <table>
+        <caption>Gespeicherte Einträge im Browser</caption>
+        <thead>
+          <tr><th scope="col">Name</th><th scope="col">Zweck</th><th scope="col">Rechtsgrundlage</th><th scope="col">Speicherdauer</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>warenkorb</code></td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+          <tr><td><code>cookie-wahl</code></td><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Analyse-Tool</h2>
+    <p>[ ]</p>
+
+    <h2>5. Bestellung und Vertragsabwicklung</h2>
+    <p>[ ]</p>
+
+    <h2>6. Zahlungsabwicklung</h2>
+    <p>[ ]</p>
+
+    <h2 id="kontaktformular">7. Kontaktformular und E-Mail</h2>
+    <p>[ ]</p>
+
+    <h2>8. Schriftarten</h2>
+    <p>[ ]</p>
+
+    <h2>9. Ihre Rechte</h2>
+    <p>[ ]</p>
+
+    <h2>10. Beschwerderecht</h2>
+    <p>[ ]</p>
+  </main>
 
     <footer> 
         <ul> 
@@ -34,9 +76,9 @@
             <li><a href="datenschutz.html">Datenschutz</a></li>
             <li><a href="lizenz.html">Lizenz</a></li>
             <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-            <li><a href="medien.html">Medien</a></li>
+            <li><a href="medien.html">Medien</a></li><li><button type="button" class="link-button" id="cookie-oeffnen">Cookie-Einstellungen</button></li>
         </ul>
         <p>© 2026 Shorttrim GmbH (fiktives Studienprojekt)</p>
     </footer>
-</body>
+<script src="js/consent.js"></script></body>
 </html>
