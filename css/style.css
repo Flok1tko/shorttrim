@@ -1,0 +1,101 @@
+:root {
+    --petrol:  #0F4C5C;
+    --akzent: #B45309;
+    --text: #1F2937;  
+    --hell: #F5F7F8;
+}
+
+body {
+    margin:  0; 
+    font-family: system-ui, sans-serif; 
+    font-size: 1.1rem; 
+    line-height: 1.6; 
+    color: var(--text); 
+    background: var(--hell); 
+}
+
+main {
+    max-width: 60rem; 
+    margin: 0 auto; 
+    padding: 1rem; 
+}
+
+header {
+    background: var(--petrol); 
+    padding: 1rem; 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.logo {
+    color: white; 
+    font-size: 1.6rem; 
+    font-weight: bold; 
+    text-decoration: none; 
+}
+
+nav  ul{
+    list-style: none; 
+    margin: 0; 
+    padding: 0;  
+    display: flex; 
+    flex-wrap:  wrap; 
+    gap: 0.5rem; 
+}
+
+nav a {
+    color: white; 
+    text-decoration: none; 
+    padding: 0.6rem 0.8rem; 
+    display: inline-block;
+    border-radius: 6px;
+}
+
+nav a:hover, 
+nav a[aria-current="page"] {
+    background: rgba(255, 255, 255, 0.2); 
+    text-decoration: underline; 
+}
+
+footer {
+    background: var(--petrol); 
+    color: white; 
+    padding: 1.5rem 1rem;
+    margin-top: 3rem; 
+}
+
+footer ul {
+    list-style: none; 
+    padding: 0; 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 1rem; 
+}
+
+footer a {
+    color: white; 
+}
+
+:focus-visible {
+    outline: 3px solid var(--akzent); 
+    outline-offset: 3px; 
+}
+header :focus-visible, 
+footer :focus-visible {
+    outline-color: #FCD34D;
+}
+
+.skip-link {
+    position: absolute; 
+    left: 1rem; 
+    top: -5rem; 
+    background: white; 
+    color: var(--petrol); 
+    padding: 0.5rem 1rem;  
+    font-weight: bold; 
+}
+.skip-link:focus {
+    top: 1rem; 
+}
