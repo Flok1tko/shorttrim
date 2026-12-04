@@ -1,3 +1,4 @@
+(() => {
 const banner = document.getElementById("cookie-banner");
 const gespeichert = localStorage.getItem("cookie-wahl");
 
@@ -25,3 +26,4 @@ document.getElementById("cookie-oeffnen").addEventListener("click", () => {
   banner.hidden = false;
   document.getElementById("cookie-titel").focus();
 });
+})();
